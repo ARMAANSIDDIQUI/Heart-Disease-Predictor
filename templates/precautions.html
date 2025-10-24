@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Precautions</title>
+</head>
+<body>
+    <h1>Precautions to Prevent Heart Disease</h1>
+    <ul>
+        {% for precaution in precautions %}
+        <li>{{ precaution }}</li>
+        {% endfor %}
+    </ul>
+    <button onclick="location.href='/'">Back to Home</button>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Heart Disease Check</title>
+</head>
+<body>
+    <h1>Enter Patient Details</h1>
+    <form method="POST">
+        <label>Age: <input type="text" name="age" required></label><br>
+        <label>Sex (1=Male, 0=Female): <input type="text" name="sex" required></label><br>
+        <label>Chest Pain Type (0-3): <input type="text" name="cp" required></label><br>
+        <label>Resting BP: <input type="text" name="trestbps" required></label><br>
+        <label>Cholesterol: <input type="text" name="chol" required></label><br>
+        <label>Fasting Blood Sugar (>120 mg/dl): <input type="text" name="fbs" required></label><br>
+        <label>Rest ECG Results (0-2): <input type="text" name="restecg" required></label><br>
+        <label>Max Heart Rate: <input type="text" name="thalach" required></label><br>
+        <label>Exercise-Induced Angina (1=Yes, 0=No): <input type="text" name="exang" required></label><br>
+        <label>ST Depression: <input type="text" name="oldpeak" required></label><br>
+        <label>Slope of ST Segment (0-2): <input type="text" name="slope" required></label><br>
+        <label>Major Vessels (0-3): <input type="text" name="ca" required></label><br>
+        <label>Thalassemia (0-3): <input type="text" name="thal" required></label><br>
+        <button type="submit">Predict</button>
+    </form>
+    <button onclick="location.href='/'">Back to Home</button>
+</body>
+</html>

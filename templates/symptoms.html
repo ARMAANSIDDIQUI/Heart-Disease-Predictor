@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Symptoms</title>
+</head>
+<body>
+    <h1>Symptoms of Heart Disease</h1>
+    <ul>
+        {% for symptom in symptoms %}
+        <li>{{ symptom }}</li>
+        {% endfor %}
+    </ul>
+    <button onclick="location.href='/'">Back to Home</button>
+</body>
+</html>
